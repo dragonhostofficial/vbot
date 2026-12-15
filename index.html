@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dragon VPS Login</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#090d16;color:#eaf0ff;font:15px system-ui}
+.card{width:min(420px,92vw);padding:34px;background:#111a2a;border:1px solid #273650;border-radius:18px;box-shadow:0 20px 70px #0008}
+h1{margin:0 0 8px;color:#ff9b42}p{color:#9eabc1;margin:0 0 25px}label{display:block;margin:15px 0 7px;color:#cbd5e1}
+input{width:100%;padding:13px;border:1px solid #34445e;border-radius:9px;background:#09111e;color:white;font-size:16px}
+button{width:100%;margin-top:22px;padding:13px;border:0;border-radius:9px;background:#f28b35;color:#101827;font-weight:800;font-size:16px;cursor:pointer}
+small{display:block;color:#7f8da5;margin-top:18px;line-height:1.5}
+</style></head><body><form class="card" method="post" action="/login"><h1>DRAGON VPS</h1><p>Secure browser terminal access</p>
+<label>VPS ID</label><input name="vps_id" type="number" min="1" required placeholder="Enter VPS ID">
+<label>VPS Password</label><input name="password" type="password" required autocomplete="current-password" placeholder="Enter VPS password">
+<button type="submit">Connect to VPS</button><small>Only enter credentials on the official terminal URL. Never share your VPS password.</small></form></body></html>
